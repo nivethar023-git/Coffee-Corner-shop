@@ -1,0 +1,33 @@
+# Coffee Ordering System
+
+A simple Python command-line program for ordering coffee. Browse the menu, add drinks to your order, view your total, and check out.
+
+## Menu
+
+- Espresso — $2.50
+- Latte — $3.50
+- Cappuccino — $3.00
+- Americano — $2.00
+
+## Requirements
+
+- Python 3
+
+## Run the program
+
+Save the program code in a file named `coffee_order.py`. Open a terminal in the folder containing the file and run:
+
+```bash
+python coffee_order.py
+```
+
+## Using the program
+
+Choose an option from the menu:
+
+- `1`–`4`: Add a coffee to your order
+- `5`: View your order and total
+- `6`: Check out
+- `7`: Exit
+
+At checkout, enter `yes` to confirm your order. Confirming checkout clears the current order.
